@@ -31,7 +31,6 @@
 - 📍 Based in Phnom Penh, Cambodia
 
 ---
-
 ## 🎓 AWS Academy Training Badges
 
 <p align="center">
@@ -46,20 +45,19 @@
   <a href="https://www.credly.com/badges/3e1efe88-99a5-48a2-bb3d-d8d1add751cd/public_url" target="_blank">
     <img src="https://images.credly.com/images/07e7ba52-aea4-431f-ba2d-a4113efd1d5a/blob" width="130" alt="AWS Academy Graduate - Cloud Operations" />
   </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
+  <br /><br />
   <a href="https://www.credly.com/badges/0e0a0aa8-9668-4a96-a62d-574a8bccaa3f/public_url" target="_blank">
     <img src="https://images.credly.com/images/e3541a0c-dd4a-4820-8052-5001006efc85/blob" width="130" alt="AWS Academy Graduate - Cloud Foundations" />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="YOUR_DATA_ENGINEERING_PUBLIC_URL" target="_blank">
+  <a href="https://www.credly.com/badges/537b5b08-b411-48e7-b631-2cb53e60e660/public_url" target="_blank">
     <img src="https://images.credly.com/images/727c2754-d727-4e27-a1aa-3de2425ce239/blob" width="130" alt="AWS Academy Graduate - Data Engineering" />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="YOUR_ML_FOUNDATIONS_PUBLIC_URL" target="_blank">
+  <a href="https://www.credly.com/badges/98c8c434-c2be-439d-b96d-85a2e83cc897/public_url" target="_blank">
     <img src="https://images.credly.com/images/8a28a66c-151d-4f2d-b021-ca7d3e146437/blob" width="130" alt="AWS Academy Graduate - Machine Learning Foundations" />
   </a>
 </p>
-
 ---
 
 ## 🛠️ Tech Stack
